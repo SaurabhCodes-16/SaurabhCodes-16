@@ -8,9 +8,10 @@
 I build vision systems that understand what happens in video: detecting and tracking objects, turning scenes into structured graphs, and training models that reason over them. I like taking ideas from papers and making them actually work, then measuring honestly whether they do.
 
 <p align="center">
-  <img src="https://giffiles.alphacoders.com/222/222573.gif" width="260" alt="Rengoku Flame Hashira">
+  <img src="https://media.giphy.com/media/UgV8Y7bDxsZDCP01eo/giphy.gif" width="360" alt="Gojo Satoru, Six Eyes">
 </p>
-<p align="center"><em>"Write code that sets your heart ablaze!"</em></p>
+<p align="center"><em>"Throughout every frame and every pixel, I alone am the one who sees."</em></p>
+<p align="center">— <strong>Six Eyes (me)</strong></p>
 
 ---
 
