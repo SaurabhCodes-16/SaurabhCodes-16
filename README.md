@@ -18,7 +18,7 @@ I build vision systems that understand what happens in images and video: detecti
 ### Open source
 | Project | Contribution | Status |
 |---|---|---|
-| **OpenCV** | [Add the ONNX `MelWeightMatrix` operator](https://github.com/opencv/opencv/pull/31360) to the DNN engine, the mel filter bank behind speech models such as Whisper. Matches the ONNX reference on 20,000 random configurations and ONNX Runtime bit for bit. | ✅ Merged into `5.x`, ships in OpenCV 5.2 |
+| **OpenCV** | [Add the ONNX `MelWeightMatrix` operator](https://github.com/opencv/opencv/pull/31360) to the DNN engine, the mel filter bank behind speech models such as Whisper. Matches the ONNX reference on 20,000 random configurations and ONNX Runtime bit for bit, with [test models](https://github.com/opencv/opencv_extra/pull/1498) in opencv_extra. | ✅ Merged into `5.x`, ships in OpenCV 5.2 |
 | **OpenCV** | [Restore Hu-moment accuracy tests](https://github.com/opencv/opencv/pull/30465) lost in the C-API cleanup: polynomial reference checks plus translation, scale, rotation and reflection invariance, validated with mutation testing. | ✅ Merged into `5.x` |
 | **OpenCV** | [Handle empty M/N/K dimensions in the DNN GEMM layer](https://github.com/opencv/opencv/pull/31305), with 56 parameterized tests. | In review |
 | **Hugging Face timm** | Resize position embeddings so pretrained [NesT](https://github.com/huggingface/pytorch-image-models/pull/2918) and [PiT](https://github.com/huggingface/pytorch-image-models/pull/2927) weights load at a new image size. | ✅ 2 merged |
