@@ -8,10 +8,10 @@
 I build vision systems that understand what happens in images and video: detecting and tracking objects, reading old documents, and turning scenes into structured data that models can reason over. I also work on the libraries underneath, mostly OpenCV's DNN engine. I like taking ideas from papers and making them actually work, then measuring honestly whether they do.
 
 <p align="center">
-  <img src="https://github.com/SaurabhCodes-16/SaurabhCodes-16/raw/main/assets/gojo.gif" width="360" alt="Gojo Satoru, Six Eyes">
+  <img src="https://github.com/SaurabhCodes-16/SaurabhCodes-16/raw/main/assets/allmight.gif" width="360" alt="All Might, My Hero Academia">
 </p>
-<p align="center"><em>"Throughout every frame and every pixel, I alone am the one who sees."</em></p>
-<p align="center">— <strong>Six Eyes (me)</strong></p>
+<p align="center"><em>"Go beyond! Plus Ultra!"</em></p>
+<p align="center">— <strong>All Might</strong></p>
 
 ---
 
