@@ -31,9 +31,6 @@ The work I enjoy most is finding the bugs that are hard to see. Kernels that los
 #### Hugging Face timm
 - Resize position embeddings so pretrained **[NesT](https://github.com/huggingface/pytorch-image-models/pull/2918)** and **[PiT](https://github.com/huggingface/pytorch-image-models/pull/2927)** weights load at a new image size.
 
-#### sbi · simulation-based inference (NumFOCUS)
-- Reported a [`to_pyro_distribution` crash](https://github.com/sbi-dev/sbi/issues/2302) for a single observation.
-
 ---
 
 ### Projects
@@ -42,35 +39,6 @@ The work I enjoy most is finding the bugs that are hard to see. Kernels that los
 - **[renaissance-ocr](https://github.com/SaurabhCodes-16/renaissance-ocr): OCR for 17th-century printed Spanish.** OpenCV page cleanup and line segmentation, a CRNN trained with CTC on synthetic degraded lines, and an LLM post-correction step that rejects replies that rewrite too much of a line.
 - **[Document Q&A API](https://github.com/SaurabhCodes-16/Document-Retrieval):** RAG backend (FastAPI, BGE embeddings, Gemini) built for the HackRx hackathon.
 
-### Experience
-- **Samsung PRISM intern:** real-time 60 Hz telemetry pipelines in C++/Python with 3D coordinate transforms; cut pipeline latency by 40%. Received a Certificate of Excellence.
-
----
-
-### Currently
-- Adding ONNX operators to OpenCV's DNN engine and fixing the edge cases they expose
-- Comparing kornia-rs image processing against OpenCV and fixing the differences
-- Learning: vision foundation models (DINOv2, CLIP, SAM), video transformers, edge deployment (ONNX / TensorRT)
-- Ask me about: OpenCV, Kornia, numerical precision in image kernels, object tracking, OCR, scene graphs, PyTorch, LoRA fine-tuning
-
----
-
-### Tech Stack
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
 
 ### Let's Connect
 <p align="center">
